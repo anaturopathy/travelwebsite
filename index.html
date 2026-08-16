@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WanderNest | Travel Planner</title>
+    <meta
+      name="description"
+      content="Plan your dream getaway with beautiful destinations and a custom itinerary generator."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <div class="brand">
+          <span class="brand-mark">✦</span>
+          <span>WanderNest</span>
+        </div>
+        <nav class="nav-links">
+          <a href="#discover">Discover</a>
+          <a href="#planner">Planner</a>
+          <a href="#experiences">Experiences</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="outline-btn">Book now</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Curated escapes for every kind of traveler</p>
+            <h1>Plan a journey that feels like a story.</h1>
+            <p class="subtext">
+              Discover dreamy destinations, design your itinerary, and turn every trip into
+              a lifetime memory.
+            </p>
+            <div class="hero-actions">
+              <button class="primary-btn">Start planning</button>
+              <button class="ghost-btn">View itineraries</button>
+            </div>
+            <ul class="stats">
+              <li><strong>120+</strong><span>Destinations</span></li>
+              <li><strong>8k</strong><span>Happy travelers</span></li>
+              <li><strong>4.9/5</strong><span>Trip rating</span></li>
+            </ul>
+          </div>
+
+          <div class="booking-card" id="planner">
+            <div class="card-header">
+              <p>Trip planner</p>
+              <span>Custom itinerary</span>
+            </div>
+
+            <form id="trip-form">
+              <label>
+                Destination
+                <select id="destination" name="destination">
+                  <option value="Bali">Bali</option>
+                  <option value="Paris">Paris</option>
+                  <option value="Kyoto">Kyoto</option>
+                  <option value="Santorini">Santorini</option>
+                  <option value="Reykjavík">Reykjavík</option>
+                </select>
+              </label>
+
+              <div class="row two-col">
+                <label>
+                  Start date
+                  <input type="date" id="start-date" name="startDate" />
+                </label>
+                <label>
+                  End date
+                  <input type="date" id="end-date" name="endDate" />
+                </label>
+              </div>
+
+              <div class="row two-col">
+                <label>
+                  Travelers
+                  <select id="travelers" name="travelers">
+                    <option>2 Travelers</option>
+                    <option>3 Travelers</option>
+                    <option>4 Travelers</option>
+                    <option>5+ Travelers</option>
+                  </select>
+                </label>
+                <label>
+                  Budget
+                  <select id="budget" name="budget">
+                    <option>Budget</option>
+                    <option>Mid-range</option>
+                    <option>Luxury</option>
+                  </select>
+                </label>
+              </div>
+
+              <label>
+                Travel vibe
+                <select id="vibe" name="vibe">
+                  <option value="Adventure">Adventure</option>
+                  <option value="Relaxation">Relaxation</option>
+                  <option value="Culture">Culture</option>
+                  <option value="Luxury">Luxury</option>
+                </select>
+              </label>
+
+              <button type="submit" class="primary-btn full-width">Create itinerary</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="discover" id="discover">
+        <div class="container">
+          <div class="section-heading">
+            <p>Popular getaways</p>
+            <h2>Choose your next escape</h2>
+          </div>
+
+          <div class="destination-grid">
+            <article class="destination-card active" data-destination="Bali">
+              <div class="card-image bali"></div>
+              <div class="card-content">
+                <div>
+                  <h3>Bali</h3>
+                  <p>Rice terraces & beach sunsets</p>
+                </div>
+                <span>From $899</span>
+              </div>
+            </article>
+
+            <article class="destination-card" data-destination="Paris">
+              <div class="card-image paris"></div>
+              <div class="card-content">
+                <div>
+                  <h3>Paris</h3>
+                  <p>Cafés, art, and romance</p>
+                </div>
+                <span>From $1,299</span>
+              </div>
+            </article>
+
+            <article class="destination-card" data-destination="Kyoto">
+              <div class="card-image kyoto"></div>
+              <div class="card-content">
+                <div>
+                  <h3>Kyoto</h3>
+                  <p>Temples and quiet gardens</p>
+                </div>
+                <span>From $1,050</span>
+              </div>
+            </article>
+
+            <article class="destination-card" data-destination="Santorini">
+              <div class="card-image santorini"></div>
+              <div class="card-content">
+                <div>
+                  <h3>Santorini</h3>
+                  <p>Cliff views & ocean breezes</p>
+                </div>
+                <span>From $1,150</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="itinerary-section" id="experiences">
+        <div class="container itinerary-layout">
+          <div class="itinerary-panel">
+            <p class="eyebrow alt">Your curated plan</p>
+            <h2 id="itinerary-title">Bali getaway</h2>
+            <div class="summary-box">
+              <span class="tag" id="trip-tag">Adventure</span>
+              <span class="tag muted" id="trip-days">4 days</span>
+            </div>
+            <ul id="itinerary-list" class="itinerary-list"></ul>
+          </div>
+
+          <aside class="insight-panel">
+            <p>Why travelers love it</p>
+            <h3 id="insight-title">Bali</h3>
+            <div class="insight-details" id="insight-details"></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="container footer-inner">
+        <div>
+          <div class="brand small-brand">
+            <span class="brand-mark">✦</span>
+            <span>WanderNest</span>
+          </div>
+        </div>
+        <p>Made for memorable adventures.</p>
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
